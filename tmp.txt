@@ -1,2 +1,4 @@
 Hi Hi Hi
 Hello Hello Hello
+這是我的第一個版本
+又加了一個小功能
